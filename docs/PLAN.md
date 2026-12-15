@@ -76,15 +76,3 @@ Kesin teslim günü kullanıcıdan henüz alınmadı; süre yaklaşık bir ay.
 Güvenli mod istemci–sunucu bağlantıları içindir: sunucu içeriği çözer ve hedef
 istemcinin anahtarıyla yeniden şifreler. Uçtan uca şifreleme olarak sunulmaz.
 
-## Hocanın geri bildirimi
-
-Güvensiz moddaki metin/PDF aktarımı tamamlanınca, güvenli moda başlamadan önce
-iki bilgisayarda ilk Wireshark kaydı alınacak. `.pcapng` dosyaları
-`captures/insecure/` klasörüne eklenecek. Yönergeler `docs/WIRESHARK.md` içinde.
-Repoya sunucu ve istemci için iki güvensiz `.pcapng` dosyası eklenmiş durumda.
-Kayıtların TCP akışları yeniden birleştirildi: iki yönlü metin, iki PDF aktarımı ve
-alıcı onayları doğrulandı. Her iki kayıttaki PDF baytları kaynak örnekle aynı.
-Paket numaraları, sürümler, IP'ler ve SHA-256 sonucu `captures/insecure/README.md` içinde.
-Güvenli mod kayıtları `captures/secure/` altında bulunur. DH, ECDH ve ML-KEM için
-sunucu ve istemci kayıtları mevcuttur. RSA kayıtları `.part` parçaları hâlindedir;
-bu nedenle Wireshark'ta doğrulanmış sayılmaz.
