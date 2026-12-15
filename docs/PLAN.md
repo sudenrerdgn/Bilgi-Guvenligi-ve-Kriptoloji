@@ -53,7 +53,7 @@ Kesin teslim günü kullanıcıdan henüz alınmadı; süre yaklaşık bir ay.
 - [x] İki fiziksel bilgisayarda karşılaştırma deneyi ve rapor sonuç tablosu
   (`captures/key-exchange/` altında iki koşunun CSV'leri; donanım/JDK/ağ bilgileri ayrıca kaydedilmeli)
 - [x] Güvensiz modda sunucu ve istemci Wireshark kayıtları; metin/PDF/ACK doğrulaması
-- [ ] Güvenli modda sunucu ve istemci Wireshark kayıtları
+- [x] Güvenli modda sunucu ve istemci Wireshark kayıtları: DH, ECDH ve ML-KEM kayıtları mevcut; RSA kayıtları parçalara bölünmüş olduğundan doğrulanamadı.
 - [x] Raporun Word taslağı: giriş, mimari, güvenli akış, dört yöntem, manuel AES ve mevcut ölçümler (`docs/RAPOR.docx`)
 - [ ] Raporun güvenli Wireshark analizi, kapak bilgileri ve son düzenlemesi; README'nin son hali ve sunum
 
@@ -85,4 +85,6 @@ Repoya sunucu ve istemci için iki güvensiz `.pcapng` dosyası eklenmiş durumd
 Kayıtların TCP akışları yeniden birleştirildi: iki yönlü metin, iki PDF aktarımı ve
 alıcı onayları doğrulandı. Her iki kayıttaki PDF baytları kaynak örnekle aynı.
 Paket numaraları, sürümler, IP'ler ve SHA-256 sonucu `captures/insecure/README.md` içinde.
-Güvenli modun iki fiziksel bilgisayarda deneyi ve gerçek kayıtları bekliyor.
+Güvenli mod kayıtları `captures/secure/` altında bulunur. DH, ECDH ve ML-KEM için
+sunucu ve istemci kayıtları mevcuttur. RSA kayıtları `.part` parçaları hâlindedir;
+bu nedenle Wireshark'ta doğrulanmış sayılmaz.
