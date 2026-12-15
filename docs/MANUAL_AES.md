@@ -156,7 +156,7 @@ ders ve inceleme amaçlıdır.
 
 ## Çalıştırma ekran görüntüleri
 
-Ece'nin demo çalıştırması ve otomatik test sonucundan alınan görüntüler aşağıdadır.
+demo çalıştırması ve otomatik test sonucundan alınan görüntüler aşağıdadır.
 
 **Anahtar genişletme: K0–K10**
 
@@ -179,12 +179,10 @@ sonuçlarının aynı olduğunu ve 2.052 manuel AES kontrolünün başarıyla
 tamamlandığını gösterir. Diğer üç görüntü, kütüphane karşılaştırma tablosu
 eklenmeden önceki demo çıktısıdır.
 
-## Sunumda kısa anlatım
-
-“128 bit anahtardan 11 tur anahtarı ürettim. Önce başlangıç anahtarını bloğa
+128 bit anahtardan 11 tur anahtarı ürettim. Önce başlangıç anahtarını bloğa
 XOR'ladım. İlk dokuz turda bayt değiştirme, satır kaydırma, sütun karıştırma ve
 tur anahtarı ekleme yaptım. Onuncu turda sütun karıştırmayı atladım. Sonucu
-bilinen vektörler ve Java AES ile karşılaştırdım.”
+bilinen vektörler ve Java AES ile karşılaştırdım.
 
 ## Kaynaklar
 
