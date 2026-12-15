@@ -75,4 +75,4 @@ Kayıt dosyalarının SHA-256 özetleri:
 
 Sonuç: güvensiz modda metin ve PDF'nin ağdan okunabildiği, iki yönde aktarım ve
 kayıt onayının bulunduğu doğrulandı. Güvenli mod için ayrı gerçek kayıt gerekiyor;
-[AES/RSA deney adımları](../../docs/SECURE_MODE.md) aynı senaryoyu şifreli olarak uygular.
+Güvenli modda aynı senaryo AES-GCM ile uygulanır; ilgili kayıtlar `captures/secure/` altında tutulur.

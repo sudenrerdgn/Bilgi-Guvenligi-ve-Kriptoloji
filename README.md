@@ -8,7 +8,7 @@ metin ve parçalı PDF aktarımı; RSA-2048, DH-2048, ECDH P-256 ve ML-KEM-768 a
 İstemci ekranında her yöntem için 10 gerçek bağlantı ölçümü, ortalamalar ve CSV
 indirme bulunur. PDF parçaları ve teslim onayları güvenli modda AES kanalı üzerinden taşınır.
 
-**Başlangıç:** [Güvenli modu birlikte çalıştırma rehberi](docs/SECURE_MODE.md).
+**Güvenli mod:** İstemcilerde aynı modu seçin; anahtar paylaşım yöntemi ve sunucu parmak iziyle bağlanın.
 **Manuel AES-128:** [Anahtar genişletme ve tur rehberi](docs/MANUAL_AES.md).
 Tur anahtarları ve ara durumları görmek için scripts/manual-aes.ps1 çalıştırın.
 Güvensiz `.pcapng` dosyalarının metin, PDF ve teslim onayları doğrulandı;
@@ -53,7 +53,7 @@ derleyin ve başlatın. Çalışan uygulama `Ctrl+C` ile durdurulur.
 Sunucu her başlatıldığında **güvensiz modda** açılır. Aşağıdaki ilk denemeden sonra
 sunucu ekranındaki **Güvenli moda geç** düğmesini kullanın. Mevcut istemciler ayrılır;
 iki istemcide de Güvenli mod seçip yöntem ve sunucu parmak izi ile yeniden bağlanın.
-Parmak izi her sunucu başlangıcında yenilenir. Ayrıntılar: [Güvenli mod](docs/SECURE_MODE.md).
+Parmak izi her sunucu başlangıcında yenilenir.
 
 Derledikten sonra VS Code içinde **üç ayrı terminalde** şu komutları çalıştırın:
 

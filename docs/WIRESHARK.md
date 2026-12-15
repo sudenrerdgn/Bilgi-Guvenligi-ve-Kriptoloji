@@ -151,4 +151,4 @@ Henüz alınmamış bir kayıt için teslim edildi bilgisi veya örnek `.pcapng`
 
 Güvenli ve güvensiz mod seçenekleri birlikte bulunur. Bu kayıtlar karşılaştırmanın
 güvensiz başlangıcını oluşturur. Şifreli metin ve PDF deneyi için
-[güvenli mod rehberini](SECURE_MODE.md) kullanın.
+Güvenli modda aynı senaryoyu AES-GCM ile tekrarlayın; anahtar paylaşımı da yakalansın diye kaydı bağlantıdan önce başlatın.

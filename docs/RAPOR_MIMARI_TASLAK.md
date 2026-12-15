@@ -174,7 +174,7 @@ DH ve ECDH koşularında sırasıyla 507.4597 ms ve 1034.5002 ms paylaşım sür
 - [Proje yönergesi](../Kriptoloji_Grup_Projesi_2026_2027.pdf): Bölüm 2, 3 ve rapor şablonu.
 - [Güvensiz deneyin belgelenmiş topolojisi](../captures/insecure/README.md): IP adresleri ve iki istemcinin bağlantıları.
 - [Kurulum ve bileşenler](../README.md): Program yerleşimi ve web portları.
-- [Güvenli mod açıklaması](SECURE_MODE.md): Seçilen parametreler ve deney sınırları.
+- Güvenli mod parametreleri ve deney sınırları bu rapor taslağında ve `docs/TWO_COMPUTER_EXPERIMENT.md` içinde açıklanır.
 - [Sunucu](../src/main/java/tr/edu/crypto/RelayServer.java): Bağlantı, yönlendirme, mod ve teslim onayı yönetimi.
 - [Yerel web arayüzü](../src/main/java/tr/edu/crypto/WebUi.java): Loopback HTTP erişimi.
 - [Anahtar paylaşımı](../src/main/java/tr/edu/crypto/KeyExchange.java) ve [güvenli kanal](../src/main/java/tr/edu/crypto/SecureChannel.java): El sıkışma, anahtar türetme ve AES-GCM.

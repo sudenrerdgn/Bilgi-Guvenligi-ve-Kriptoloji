@@ -67,7 +67,7 @@ Kesin teslim günü kullanıcıdan henüz alınmadı; süre yaklaşık bir ay.
 - Güvenli modda metin ve tüm PDF çerçeveleri aynı AES kanalını kullanır.
 - Ece'nin bu haftaki tercihi: RSA-2048 ile ilk deney, AES-128-GCM ve Java
   kütüphanesi; mesaj/PDF, mod seçimi, testler ve açıklama dokümanı birlikte.
-- Ölçüm sınırları ve çalışma adımları `docs/SECURE_MODE.md` içinde.
+- Ölçüm sınırları `docs/TWO_COMPUTER_EXPERIMENT.md`, güvenli aktarım akışı bu plandaki parametrelerde açıklanır.
 - Manuel AES-128 blok çekirdeği kriptografi API'si kullanmadan eklendi.
   Anahtar genişletme ve tur işlemleri docs/MANUAL_AES.md içinde açıklanır.
   Bilinen vektörler ve 1000 girdide Java AES ile doğruluk karşılaştırması yapılır.
