@@ -1,4 +1,4 @@
-# Ece: manuel AES-128, anahtar genişletme ve turlar
+#manuel AES-128, anahtar genişletme ve turlar
 
 ManualAes128.java kriptografi API'si çağırmadan AES-128 blok şifreleme ve çözme
 yapar. Cipher, testte ve demoda bağımsız karşılaştırma için kullanılır. List ve
