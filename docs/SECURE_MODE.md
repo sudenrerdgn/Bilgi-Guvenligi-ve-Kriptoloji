@@ -1,4 +1,4 @@
-# Güvenli metin ve PDF aktarımı — Zeynep ve Ece için çalışma rehberi
+# Güvenli metin ve PDF aktarımı
 
 Bu aşamada sunucu mod düğmesi, dört anahtar paylaşım yöntemi, şifreli metin/PDF ve
 karşılaştırma ölçümleri vardır. PDF her iki modda çalışır. Ağda Java JCA/JCE
